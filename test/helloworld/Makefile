@@ -8,7 +8,7 @@ PKG_RELEASE:=1
  
 # Source settings (i.e. where to find the source codes)
 # This is a custom variable, used below
-SOURCE_DIR:= $(TOPDIR)/feeds/custom_packages/test/helloworld/src/
+SOURCE_DIR:= $(TOPDIR)/feeds/custom_packages/test/helloworld/src
 
  
 include $(INCLUDE_DIR)/package.mk
@@ -29,8 +29,8 @@ endef
 # The last command is necessary to ensure our preparation instructions remain compatible with the patching system.
 define Build/Prepare
 		mkdir -p $(PKG_BUILD_DIR)
-		@echo "pkg dir $(PKG_BUILD_DIR)"
-		cp $(SOURCE_DIR)/* $(PKG_BUILD_DIR)
+		@echo -e "\n\n\n\n pkg dir $(PKG_BUILD_DIR)\n\n\n"
+		cp -r $(SOURCE_DIR)/* $(PKG_BUILD_DIR)
 		$(Build/Patch)
 endef
  
