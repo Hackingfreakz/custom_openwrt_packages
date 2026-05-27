@@ -8,7 +8,8 @@ PKG_RELEASE:=1
  
 # Source settings (i.e. where to find the source codes)
 # This is a custom variable, used below
-SOURCE_DIR:=../src
+SOURCE_DIR:= $(TOPDIR)/feeds/custom_packages/test/helloworld/src/
+
  
 include $(INCLUDE_DIR)/package.mk
  
